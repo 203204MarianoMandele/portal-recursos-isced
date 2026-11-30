@@ -1,0 +1,4 @@
+*.tpm
+*.log
+.DS_Stone
+Thumbs.db
