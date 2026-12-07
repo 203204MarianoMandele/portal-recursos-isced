@@ -23,7 +23,16 @@ echo -e "*.tmp\n*.log\n.DS_Store\nThumbs.db" > .gitignore;
 
 5. Ligação do projecto local ao GitHub através do comando git remote add origin https://github.com/203024MarianoMandele/portal-recursos-isced.git e por ultimo usou-se o comando git push -u origin main para enviar os ficheiros e o commit do repositório local para o Github.
 _________________________________________________________________________________________________________________________________________
-                                                           Revisão entre pares 
+                                                           Revisão de Código e Pull Requests no GitHub
+Neste quesito, procedeu-se com a revisão entre pares ou seja, o carregamento de ficheiros dos estudantes B e C. E, um breve comentário dos ficheiros. Após isso confirmou-se a margem.
+Sequentemente, regressou-se a branch principal a partir para proceder com a sincronização local. Utilizaram-se os seguintes comandos:
+git switch main (para mudar o ambiente de trabalho para a branch principal);
+git pull origin main (permitiu fazer a ligação para o repositório remoto do git hub);
+ls -la # Confirme que README.md, .gitignore, disciplinas.json e guia-estudante.md para verificação dos ficheiros em destaque.
+
+_________________________________________________________________________________________________________________________________________                                                            Simulação e Resolução de um Conflito de Merge
+Acessou-se a Branch principal e alterou-se a linha do ficheiro README.md para
+«# Portal Académico Oficial - ISCED-Huíla», e posteriormente fez-se o commit e o envio com o git push origin main.
 
     
                                                             
