@@ -1,4 +1,4 @@
-#Portal de Recursos Digitais -ISCED-Huila
+#Repositório de Informática Educativa - Lubango
 ## Elementos do Grupo
 1. Mariano Nangolo Nambalo Mandele (Estudante A)
 2. Florinda Nangombe Massarico (Estudante B)
